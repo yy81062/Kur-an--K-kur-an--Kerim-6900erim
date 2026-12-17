@@ -1,0 +1,95 @@
+name: Ses Paketi (meal ve tefsir erkek sesi)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+
+      - name: Dosyalari kontrol et
+        run: |
+          for z in $(find . -maxdepth 4 -type f -iname "*.zip" -not -path "./.git/*" -not -path "./node_modules/*"); do
+            echo "Zip bulundu, aciliyor: $z"
+            unzip -oq "$z" -d "_zip_$(basename "$z" .zip)" || true
+          done
+          MISSING=""
+          for f in fetch_data.py make_voice.py voice_clips.json tecvit.json; do
+            if [ ! -f "$f" ]; then
+              base="${f%.*}"
+              ext=".${f##*.}"
+              F=$(find . -maxdepth 6 -type f \( -name "$f" -o -iname "${base}*${ext}" \) -not -path "./.git/*" -not -path "./node_modules/*" -not -path "./www/*" -not -path "./android/*" | sort | head -n 1)
+              if [ -n "$F" ]; then
+                echo "$f bulundu: $F -> ana klasore kopyalaniyor"
+                cp -f "$F" "./$f"
+              else
+                MISSING="$MISSING $f"
+              fi
+            fi
+          done
+          echo "--- Depodaki dosyalar ---"
+          find . -maxdepth 3 -type f -not -path "./.git/*" -not -path "./node_modules/*" | sort | head -n 80
+          if [ -n "$MISSING" ]; then
+            for f in $MISSING; do echo "::error::Eksik dosya: $f"; done
+            echo "::error::Bu dosyalari depoya yukleyin: Add file > Upload files"
+            exit 1
+          fi
+          echo "Tum dosyalar tamam."
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Kuran ve tefsir metnini indir
+        run: |
+          mkdir -p www
+          python3 fetch_data.py
+
+      - name: Onceki ses paketini al (kaldigi yerden devam)
+        run: |
+          mkdir -p www/voice
+          git clone --depth 1 --branch gh-pages "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" /tmp/ghp || echo "Onceki paket yok, bastan baslanacak"
+          if [ -d /tmp/ghp/voice ]; then cp -r /tmp/ghp/voice/. www/voice/; fi
+          du -sh www/voice || true
+
+      - name: Erkek ses dosyalarini uret (Microsoft Edge sesi, ucretsiz)
+        continue-on-error: true
+        timeout-minutes: 320
+        env:
+          VOICE_KINDS: x,m,t
+          VOICE_MAX_MB: "900"
+          VOICE_MAX_SEC: "18000"
+          VOICE_CONC: "6"
+        run: |
+          python3 -m pip install edge-tts
+          python3 make_voice.py
+
+      - name: Pages dalina yayinla
+        if: always()
+        run: |
+          rm -rf site
+          mkdir site
+          cp -r www/voice site/voice
+          touch site/.nojekyll
+          echo "Kuran ses paketi" > site/index.html
+          du -sh site
+          cd site
+          git init -q
+          git checkout -q -b gh-pages
+          git config user.name "ses-paketi"
+          git config user.email "ses-paketi@users.noreply.github.com"
+          git config http.postBuffer 1048576000
+          git add -A
+          git commit -q -m "Ses paketi"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages
+          OWNER=$(echo "${GITHUB_REPOSITORY_OWNER}" | tr 'A-Z' 'a-z')
+          REPO="${GITHUB_REPOSITORY#*/}"
+          echo "Yayinlandi. Adres: https://${OWNER}.github.io/${REPO}/voice/index.json"

@@ -1,0 +1,536 @@
+[
+ {
+  "id": "izhar_halki",
+  "t": "İzhar-ı Halkî",
+  "s": "Sakin nun veya tenvinden sonra boğaz harfleri gelirse nun açık okunur.",
+  "l": "ء ه ع ح غ خ",
+  "d": "Bu altı harfin mahreci boğazdır, nun'un mahreci ise dil ucudur. Mahrecler birbirinden uzak olduğu için nun gizlenmez ve katılmaz. Nun sesini genizden getirmeden, net ve açık okuruz; sonra hemen boğaz harfine geçeriz. Burada gunne yapılmaz.",
+  "ex": [
+   {
+    "a": "مَنْ آمَنَ",
+    "r": "men âmene"
+   },
+   {
+    "a": "عَذَابٌ أَلِيمٌ",
+    "r": "azâbun elîm"
+   },
+   {
+    "a": "مِنْ هَادٍ",
+    "r": "min hâdin"
+   },
+   {
+    "a": "سَمِيعٌ عَلِيمٌ",
+    "r": "semîun alîm"
+   },
+   {
+    "a": "مِنْ خَيْرٍ",
+    "r": "min hayrin"
+   },
+   {
+    "a": "مِنْ غِلٍّ",
+    "r": "min gıllin"
+   }
+  ]
+ },
+ {
+  "id": "idgam_bigunne",
+  "t": "İdgâm-ı Bigunne (Yenmu)",
+  "s": "Sakin nun veya tenvinden sonra ye, nun, mim ve vav gelirse nun bu harfe katılır ve gunneli okunur.",
+  "l": "ي ن م و",
+  "d": "Bu dört harf 'yenmu' kelimesiyle hatırlanır. Nun sesi kendinden sonraki harfe katılır, o harf şeddeli gibi okunur ve genizden iki hareke miktarı gunne yapılır. Dikkat: Nun ve onu izleyen harf aynı kelimede ise idgâm yapılmaz, nun açık okunur; buna izhar-ı mutlak denir. Dünyâ ve bunyân kelimeleri bunun örnekleridir.",
+  "ex": [
+   {
+    "a": "مَنْ يَقُولُ",
+    "r": "mey yekûlu"
+   },
+   {
+    "a": "مِنْ نُورٍ",
+    "r": "min nûrin",
+    "n": "nun sesi nuna katılır"
+   },
+   {
+    "a": "مِنْ مَالٍ",
+    "r": "mim mâlin"
+   },
+   {
+    "a": "مِنْ وَالٍ",
+    "r": "min vâlin",
+    "n": "nun vava katılır"
+   },
+   {
+    "a": "خَيْرًا يَرَهُ",
+    "r": "hayray yerah"
+   }
+  ]
+ },
+ {
+  "id": "idgam_bilagunne",
+  "t": "İdgâm-ı Bilâ Gunne (Lâm ve Râ)",
+  "s": "Sakin nun veya tenvinden sonra lâm veya râ gelirse nun tamamen katılır, gunne yapılmaz.",
+  "l": "ل ر",
+  "d": "Sakin nun veya tenvinden sonra lâm ya da râ gelirse nun sesi tamamen kendinden sonraki harfe katılır. Burada gunne yapılmaz; ses genizden değil, doğrudan harfin mahrecinden çıkar ve harf şeddeli gibi okunur.",
+  "ex": [
+   {
+    "a": "مِنْ رَبِّهِمْ",
+    "r": "mir rabbihim"
+   },
+   {
+    "a": "هُدًى لِلْمُتَّقِينَ",
+    "r": "hüdel lilmuttakîn"
+   },
+   {
+    "a": "غَفُورٌ رَحِيمٌ",
+    "r": "gafûrur rahîm"
+   },
+   {
+    "a": "مِنْ لَدُنْهُ",
+    "r": "mil ledünhü"
+   }
+  ]
+ },
+ {
+  "id": "iklab",
+  "t": "İklâb",
+  "s": "Sakin nun veya tenvinden sonra be gelirse nun mime çevrilir ve gunneli okunur.",
+  "l": "ب",
+  "d": "Sakin nun veya tenvinden sonra be harfi gelirse nun sesi mim sesine çevrilir. Dudaklar hafifçe kapatılır ve genizden iki hareke miktarı gunne yapılır. Mim sesi gizlenerek okunur.",
+  "ex": [
+   {
+    "a": "مِنْ بَعْدِ",
+    "r": "mim ba'di"
+   },
+   {
+    "a": "سَمِيعٌ بَصِيرٌ",
+    "r": "semîum basîr"
+   },
+   {
+    "a": "أَنْبِئْهُمْ",
+    "r": "embi'hüm"
+   }
+  ]
+ },
+ {
+  "id": "ihfa_hakiki",
+  "t": "İhfâ-i Hakîkî",
+  "s": "Sakin nun veya tenvinden sonra on beş ihfa harfinden biri gelirse nun gizlenerek gunneli okunur.",
+  "l": "ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك",
+  "d": "Sakin nun veya tenvinden sonra bu on beş harften biri gelirse nun ne açık okunur ne de tamamen katılır; gizlenir. Dil, harfin mahrecine yaklaştırılır ama değdirilmez ve genizden iki hareke miktarı gunne yapılır. Kalın harflerden önce ihfa kalın, diğerlerinden önce ince okunur.",
+  "ex": [
+   {
+    "a": "مِنْ قَبْلُ",
+    "r": "min kablü"
+   },
+   {
+    "a": "أَنْتُمْ",
+    "r": "entüm"
+   },
+   {
+    "a": "مَنْ كَانَ",
+    "r": "men kâne"
+   },
+   {
+    "a": "مِنْ ثَمَرَةٍ",
+    "r": "min semeretin"
+   },
+   {
+    "a": "عَذَابًا شَدِيدًا",
+    "r": "azâben şedîdâ"
+   }
+  ]
+ },
+ {
+  "id": "ihfa_sefevi",
+  "t": "İhfâ-i Şefevî",
+  "s": "Sakin mimden sonra be gelirse mim gizlenerek gunneli okunur.",
+  "l": "ب",
+  "d": "Sakin mimden sonra be gelirse mim gizlenir. Dudaklar tam kapatılmadan birbirine yaklaştırılır, genizden iki hareke miktarı gunne yapılır ve sonra be okunur.",
+  "ex": [
+   {
+    "a": "تَرْمِيهِمْ بِحِجَارَةٍ",
+    "r": "termîhim bi hicâretin"
+   },
+   {
+    "a": "وَهُمْ بِالْآخِرَةِ",
+    "r": "ve hüm bil âhireti"
+   },
+   {
+    "a": "إِنَّ رَبَّهُمْ بِهِمْ",
+    "r": "inne rabbehüm bihim"
+   }
+  ]
+ },
+ {
+  "id": "idgam_mimeyn",
+  "t": "İdgâm-ı Mimeyn",
+  "s": "Sakin mimden sonra mim gelirse ilk mim ikinciye katılır ve gunneli okunur.",
+  "l": "م",
+  "d": "İki mim yan yana gelip ilki sakin olunca, ilk mim ikinci mime katılır. Dudaklar kapanır, mim şeddeli gibi okunur ve iki hareke miktarı genizden gunne yapılır.",
+  "ex": [
+   {
+    "a": "لَهُمْ مَا",
+    "r": "lehüm mâ"
+   },
+   {
+    "a": "أَمْ مَنْ",
+    "r": "em men"
+   },
+   {
+    "a": "كَمْ مِنْ",
+    "r": "kem min"
+   }
+  ]
+ },
+ {
+  "id": "izhar_sefevi",
+  "t": "İzhâr-ı Şefevî",
+  "s": "Sakin mimden sonra mim ve be dışındaki harfler gelirse mim açık okunur.",
+  "l": "",
+  "d": "Mim dudaklardan çıkar. Sakin mimden sonra mim ve be dışındaki bir harf gelirse mim açık ve net okunur, gunne yapılmaz. Özellikle vav ve fe harfi gelirse mimin gizlenmemesine veya karışmamasına dikkat edilir.",
+  "ex": [
+   {
+    "a": "أَنْعَمْتَ عَلَيْهِمْ",
+    "r": "en'amte aleyhim"
+   },
+   {
+    "a": "هُمْ فِيهَا",
+    "r": "hüm fîhâ"
+   },
+   {
+    "a": "عَلَيْهِمْ وَلَا",
+    "r": "aleyhim ve lâ"
+   },
+   {
+    "a": "أَمْ لَمْ",
+    "r": "em lem"
+   }
+  ]
+ },
+ {
+  "id": "gunne",
+  "t": "Gunne (Şeddeli Nun ve Mim)",
+  "s": "Şeddeli nun ve şeddeli mim genizden iki hareke miktarı gunneli okunur.",
+  "l": "ن م",
+  "d": "Gunne, genizden çıkan tatlı bir sestir. Şeddeli nun ve şeddeli mimde sesi iki hareke miktarı genizde tutarız. Gunne ayrıca idgâm, ihfa ve iklabda da bulunur.",
+  "ex": [
+   {
+    "a": "إِنَّ",
+    "r": "inne"
+   },
+   {
+    "a": "ثُمَّ",
+    "r": "summe"
+   },
+   {
+    "a": "الْجَنَّةِ",
+    "r": "el cenneti"
+   },
+   {
+    "a": "عَمَّ",
+    "r": "amme"
+   }
+  ]
+ },
+ {
+  "id": "kalkale",
+  "t": "Kalkale",
+  "s": "Kalkale harfleri sakin olunca mahrecinde kuvvetli bir yankıyla okunur.",
+  "l": "ق ط ب ج د",
+  "d": "Bu harfler sakin olduğunda mahreçlerinde kuvvetli bir titreşim yapılır; buna kalkale denir. Harf kelimenin ortasında sakinse kalkale-i suğra, durak yapılan yerde ise daha kuvvetli olan kalkale-i kübra yapılır. Kalkale harfe hareke eklemek değil, sesi mahrecinden sektirmektir.",
+  "ex": [
+   {
+    "a": "يَقْطَعُونَ",
+    "r": "yaktaûne"
+   },
+   {
+    "a": "قَدْ",
+    "r": "kad"
+   },
+   {
+    "a": "أَحَدٌ",
+    "r": "ehad",
+    "n": "durakta kalkale-i kübra"
+   },
+   {
+    "a": "الْفَلَقِ",
+    "r": "el felak",
+    "n": "durakta kalkale-i kübra"
+   }
+  ]
+ },
+ {
+  "id": "tabii_med",
+  "t": "Tabiî Med (Asli Med)",
+  "s": "Med harflerinden sonra hemze veya sükun yoksa iki elif miktarı uzatılır.",
+  "l": "ا و ي",
+  "d": "Med harfleri; üstünde cezim olmayan elif, öncesi damme olan sakin vav ve öncesi kesre olan sakin yedir. Bunlardan sonra hemze veya sükun gelmezse harf iki elif miktarı, yani yaklaşık iki hareke uzatılır. Bu uzatma harfin doğasındandır; eksik ya da fazla yapılmaz.",
+  "ex": [
+   {
+    "a": "قَالَ",
+    "r": "kâle"
+   },
+   {
+    "a": "يَقُولُ",
+    "r": "yekûlu"
+   },
+   {
+    "a": "قِيلَ",
+    "r": "kîle"
+   },
+   {
+    "a": "نُوحِيهَا",
+    "r": "nûhîhâ"
+   }
+  ]
+ },
+ {
+  "id": "muttasil_med",
+  "t": "Muttasıl Med",
+  "s": "Med harfinden sonra aynı kelimede hemze gelirse dört veya beş elif uzatılır.",
+  "l": "",
+  "d": "Muttasıl, bitişik demektir; med harfi ile hemze aynı kelimededir. Bu med vaciptir, yani zorunludur. Hafs kıraatine göre genellikle dört veya beş elif miktarı uzatılır ve okumanın başından sonuna aynı miktar korunur.",
+  "ex": [
+   {
+    "a": "السَّمَاءِ",
+    "r": "es semâi"
+   },
+   {
+    "a": "جَاءَ",
+    "r": "câe"
+   },
+   {
+    "a": "سُوءٍ",
+    "r": "sûin"
+   },
+   {
+    "a": "جِيءَ",
+    "r": "cîe"
+   }
+  ]
+ },
+ {
+  "id": "munfasil_med",
+  "t": "Munfasıl Med",
+  "s": "Med harfi bir kelimenin sonunda, hemze sonraki kelimenin başında ise dört veya beş elif uzatılır.",
+  "l": "",
+  "d": "Munfasıl, ayrı demektir; med harfi ile hemze ayrı kelimelerdedir. Bu med câizdir. Hafs kıraatine göre genellikle dört veya beş elif uzatılır. Hafızlıkta bir sureyi okurken seçtiğimiz miktarı sonuna kadar korumak gerekir.",
+  "ex": [
+   {
+    "a": "بِمَا أُنْزِلَ",
+    "r": "bimâ unzile"
+   },
+   {
+    "a": "إِنَّا أَعْطَيْنَاكَ",
+    "r": "innâ a'taynâke"
+   },
+   {
+    "a": "قُوا أَنْفُسَكُمْ",
+    "r": "kû enfüsekum"
+   },
+   {
+    "a": "فِي أَنْفُسِكُمْ",
+    "r": "fî enfüsikum"
+   }
+  ]
+ },
+ {
+  "id": "lazim_med",
+  "t": "Lâzım Med",
+  "s": "Med harfinden sonra aynı kelimede şeddeli veya sakin harf gelirse altı elif uzatılır.",
+  "l": "",
+  "d": "Lâzım, zorunlu demektir; bu med her zaman altı elif miktarıdır. Kelimede olursa kelime medi, harflerin isimlerinde olursa harf medi olarak adlandırılır. Ed-dâllîn kelimesi kelime medine, Elif Lâm Mîm'deki lâm ve mîm ise harf medine örnektir.",
+  "ex": [
+   {
+    "a": "الضَّالِّينَ",
+    "r": "ed dâllîn"
+   },
+   {
+    "a": "الْحَاقَّةُ",
+    "r": "el hâkka"
+   },
+   {
+    "a": "الم",
+    "r": "elif lâm mîm",
+    "n": "harf medi"
+   }
+  ]
+ },
+ {
+  "id": "ariz_med",
+  "t": "Ârız Med (Durak Medi)",
+  "s": "Durak yapılınca son harften önceki med harfi iki, dört veya altı elif uzatılabilir.",
+  "l": "",
+  "d": "Ârız, sonradan gelen demektir; sebep, durak yapıldığında son harfin sakin olmasıdır. Ayet sonunda durduğumuzda uygulanır, devam edildiğinde uygulanmaz. İki, dört veya altı elif uzatılır; hangisi seçildiyse tüm durak yerlerinde aynısı kullanılır.",
+  "ex": [
+   {
+    "a": "نَسْتَعِينُ",
+    "r": "nestaîn"
+   },
+   {
+    "a": "الْعَالَمِينَ",
+    "r": "el âlemîn"
+   },
+   {
+    "a": "الرَّحِيمِ",
+    "r": "er rahîm"
+   },
+   {
+    "a": "الدِّينِ",
+    "r": "ed dîn"
+   }
+  ]
+ },
+ {
+  "id": "lin_med",
+  "t": "Lîn Med",
+  "s": "Öncesi fetha olan sakin vav veya yeden sonra durak yapılırsa uzatma yapılabilir.",
+  "l": "و ي",
+  "d": "Lîn, yumuşak demektir. Bu harfler med harfi gibi tam uzatılmaz; fetha ile birlikte yumuşak bir geçiş yapar. Sadece durakta ve son harf sakinleşmişse iki, dört veya altı elif uzatılabilir. Devam hâlinde uzatma olmaz.",
+  "ex": [
+   {
+    "a": "خَوْفٍ",
+    "r": "havf"
+   },
+   {
+    "a": "قُرَيْشٍ",
+    "r": "kureyş"
+   },
+   {
+    "a": "بَيْتِ",
+    "r": "beyt"
+   }
+  ]
+ },
+ {
+  "id": "misleyn",
+  "t": "İdgâm-ı Misleyn, Mütecâniseyn, Mütekâribeyn",
+  "s": "Aynı veya yakın mahrecli harfler yan yana gelip ilki sakinse ilk harf ikinciye katılır.",
+  "l": "",
+  "d": "Misleyn: ikisi de aynı harftir, örneğin be ile be. Mütecâniseyn: mahreçleri aynı fakat sıfatları farklıdır, örneğin dal ile te. Mütekâribeyn: mahreçleri birbirine yakındır, örneğin lâm ile râ. Bu durumlarda ilk harf sakinse ikinci harfe katılır ve ikinci harf şeddeli gibi okunur.",
+  "ex": [
+   {
+    "a": "اضْرِبْ بِعَصَاكَ",
+    "r": "ıdrib bi asâke",
+    "n": "misleyn"
+   },
+   {
+    "a": "قَدْ تَبَيَّنَ",
+    "r": "kat tebeyyene",
+    "n": "mütecâniseyn"
+   },
+   {
+    "a": "ارْكَبْ مَعَنَا",
+    "r": "irkam meanâ",
+    "n": "mütecâniseyn"
+   },
+   {
+    "a": "قُلْ رَبِّ",
+    "r": "kur rabbi",
+    "n": "mütekâribeyn"
+   }
+  ]
+ },
+ {
+  "id": "lafza_i_celal",
+  "t": "Lafza-i Celâl (Allah Lafzı)",
+  "s": "Allah lafzında lâm, öncesi fetha veya damme ise kalın; kesre ise ince okunur.",
+  "l": "",
+  "d": "Allah lafzının lâmı, kendinden önceki harekeye göre değişir. Önceki harf fethalı veya dammeli ise lâm kalın, kesreli ise ince okunur. Lafız cümlenin başındaysa da kalın okunur.",
+  "ex": [
+   {
+    "a": "قَالَ اللَّهُ",
+    "r": "kâlallâhu",
+    "n": "kalın"
+   },
+   {
+    "a": "رَسُولُ اللَّهِ",
+    "r": "resûlüllâhi",
+    "n": "kalın"
+   },
+   {
+    "a": "بِسْمِ اللَّهِ",
+    "r": "bismillâhi",
+    "n": "ince"
+   },
+   {
+    "a": "الْحَمْدُ لِلَّهِ",
+    "r": "elhamdü lillâhi",
+    "n": "ince"
+   }
+  ]
+ },
+ {
+  "id": "ra_harfi",
+  "t": "Râ Harfi (Tefhim ve Terkik)",
+  "s": "Râ harfi harekesine göre kalın veya ince okunur.",
+  "l": "",
+  "d": "Râ harfi fethalı veya dammeli ise kalın okunur. Kesreli ise ince okunur. Sakin râdan önce kesre varsa ince, fetha veya damme varsa kalın okunur. Ancak kesreden sonra gelen sakin râdan sonra, aynı kelimede kalın harf gelirse râ kalın okunur.",
+  "ex": [
+   {
+    "a": "رَبِّ",
+    "r": "rabbi",
+    "n": "kalın"
+   },
+   {
+    "a": "رُسُلٌ",
+    "r": "rusülün",
+    "n": "kalın"
+   },
+   {
+    "a": "رِزْقًا",
+    "r": "rızkan",
+    "n": "ince"
+   },
+   {
+    "a": "فِرْعَوْنَ",
+    "r": "fir'avne",
+    "n": "ince"
+   },
+   {
+    "a": "قِرْطَاسٍ",
+    "r": "kırtâsin",
+    "n": "kalın"
+   }
+  ]
+ },
+ {
+  "id": "vakf_isaretleri",
+  "t": "Vakıf (Durak) İşaretleri",
+  "s": "Ayet aralarındaki küçük harfler nerede durulacağını gösterir.",
+  "l": "",
+  "d": "Mim: vakf-ı lâzım, mutlaka durulur. Tı: vakf-ı mutlak, durmak daha iyidir. Cim: vakf-ı câiz, durmak da geçmek de serbesttir. Zı: vakf-ı mücevvez, geçmek daha iyidir. Sâd: vakf-ı murahhas, zaruret hâlinde durulur. Lâ: durulmaz. Kıl'â: durmak evlâ. Sıl'â: geçmek evlâ.",
+  "ex": [
+   {
+    "a": "م",
+    "r": "mim: vakf-ı lâzım"
+   },
+   {
+    "a": "ط",
+    "r": "tı: vakf-ı mutlak"
+   },
+   {
+    "a": "ج",
+    "r": "cim: vakf-ı câiz"
+   },
+   {
+    "a": "ز",
+    "r": "zı: vakf-ı mücevvez"
+   },
+   {
+    "a": "ص",
+    "r": "sâd: vakf-ı murahhas"
+   },
+   {
+    "a": "لا",
+    "r": "lâ: durulmaz"
+   },
+   {
+    "a": "قلى",
+    "r": "kıl'â: durmak evlâ"
+   },
+   {
+    "a": "صلى",
+    "r": "sıl'â: geçmek evlâ"
+   }
+  ]
+ }
+]

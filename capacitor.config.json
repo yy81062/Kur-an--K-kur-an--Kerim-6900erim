@@ -1,0 +1,9 @@
+{
+  "appId": "com.yusuf.kuranikerim",
+  "appName": "Kur’an-ı Kerim",
+  "webDir": "www",
+  "backgroundColor": "#000000",
+  "server": {
+    "androidScheme": "https"
+  }
+}
